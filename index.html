@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neon OS Documentation</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <nav id="navbar">
+        <header>Neon OS Manual</header>
+        <ul>
+            <li><a class="nav-link" href="#System_Boot_Protocol">System Boot Protocol</a></li>
+            <li><a class="nav-link" href="#Command_Line_Basics">Command Line Basics</a></li>
+            <li><a class="nav-link" href="#Memory_Management">Memory Management</a></li>
+            <li><a class="nav-link" href="#Network_Uplink">Network Uplink</a></li>
+            <li><a class="nav-link" href="#Security_Protocols">Security Protocols</a></li>
+        </ul>
+    </nav>
+
+    <main id="main-doc">
+        
+        <section class="main-section" id="System_Boot_Protocol">
+            <header>System Boot Protocol</header>
+            <p>Welcome to the Neon OS environment. To initiate the boot sequence, you must first ensure your hardware meets the minimum cyber-deck requirements.</p>
+            <p>The kernel loads immediately after the BIOS handoff. If you experience a kernel panic, please consult your local system administrator.</p>
+            <code>init_sequence --force --verbose</code>
+            <ul>
+                <li>Check power coupling.</li>
+                <li>Verify bios integrity.</li>
+            </ul>
+        </section>
+
+        <section class="main-section" id="Command_Line_Basics">
+            <header>Command Line Basics</header>
+            <p>The command line is the soul of Neon OS. It allows direct manipulation of the file system without the overhead of a GUI.</p>
+            <p>Here are the standard commands utilized by operators in the field:</p>
+            <ul>
+                <li><strong>LS</strong>: Lists sector contents.</li>
+                <li><strong>CD</strong>: Change directory depth.</li>
+                <li><strong>RM</strong>: Remove data permanently.</li>
+            </ul>
+            <p>To list all hidden files in the current sector, use the following syntax:</p>
+            <code>ls -all --hidden</code>
+        </section>
+
+        <section class="main-section" id="Memory_Management">
+            <header>Memory Management</header>
+            <p>Neon OS utilizes a unique heap allocation strategy designed for high-speed data traversing. Memory leaks are automatically cauterized by the system daemon.</p>
+            <p>When writing scripts, you must manually allocate buffer space if you intend to bypass the garbage collector.</p>
+            <code>malloc(1024 * sizeof(char));</code>
+            <p>Failure to free memory will result in a stack overflow event, crashing your current session.</p>
+        </section>
+
+        <section class="main-section" id="Network_Uplink">
+            <header>Network Uplink</header>
+            <p>Connecting to the global grid requires a handshake protocol. This ensures that your connection is encrypted via the standard SSH tunnels.</p>
+            <p>To open a port, you must have root privileges. The default port for Neon OS data transfer is 8080.</p>
+            <code>ssh user@remote_host -p 8080</code>
+            <ul>
+                <li>Ensure firewall is open.</li>
+                <li>Generate RSA keys before connecting.</li>
+            </ul>
+        </section>
+
+        <section class="main-section" id="Security_Protocols">
+            <header>Security Protocols</header>
+            <p>Security is paramount. The ICE (Intrusion Countermeasures Electronics) barriers are active by default.</p>
+            <p>Do not attempt to modify the core system files unless you have Level 5 clearance.</p>
+            <code>sudo chmod 777 /restricted/files</code>
+            <p>Using the command above is dangerous and usually prohibited. It grants read, write, and execute permissions to all users.</p>
+            <p>Always remember to log out when leaving your terminal unattended.</p>
+        </section>
+
+    </main>
+</body>
+</html>
